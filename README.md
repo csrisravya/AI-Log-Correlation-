@@ -66,11 +66,11 @@ Built to run **100% in the cloud for free** (zero credit card or local GPU requi
 ## 🚀 Quickstart Guide (Google Colab)
 
 ### 1. Generate a Free Gemini API Key
-1. Visit [Google AI Studio](https://google.com) and sign in with a Google account.
+1. Visit Google AI Studio and sign in with a Google account.
 2. Click **Create API key** → **Create API key in new project** and copy the key (`AIza...`).
 
 ### 2. Configure Google Colab Secrets
-1. Open [Google Colab](https://google.com) and create a **New Notebook**.
+1. Open Google Colab and create a **New Notebook**.
 2. Click the **Key icon (Secrets)** in the left sidebar.
 3. Add a new secret named `GEMINI_API_KEY` with your copied API key as the value.
 4. Toggle **Notebook access** to **ON**.
