@@ -81,52 +81,6 @@ Built to run **100% in the cloud for free** (zero credit card or local GPU requi
 3. Click the generated Gradio interface or public `*.gradio.live` link.
 4. Upload your three JSON log files (`azure_logs.json`, `mfa_logs.json`, `endpoint_logs.json`) and click **Submit**.
 
----
-
-## 📂 Input JSON Schema
-
-Each uploaded JSON file must contain an array of log objects sharing a common `user` identifier:
-
-* **`mfa_logs.json`**:
-  ```json
-  [
-    {
-      "timestamp": "2026-12-05T08:00:00Z",
-      "user": "alice@corp.com",
-      "ip": "185.220.101.4",
-      "country": "Russia",
-      "status": "Failure",
-      "method": "Push"
-    }
-  ]
-  ```
-* **`azure_logs.json`**:
-  ```json
-  [
-    {
-      "timestamp": "2026-12-05T08:02:00Z",
-      "user": "alice@corp.com",
-      "ip": "185.220.101.4",
-      "operation": "Add member to role: Global Administrator",
-      "status": "Success"
-    }
-  ]
-  ```
-* **`endpoint_logs.json`**:
-  ```json
-  [
-    {
-      "timestamp": "2026-12-05T08:04:00Z",
-      "user": "alice@corp.com",
-      "host": "WIN-FIN-01",
-      "event_id": 4688,
-      "process": "powershell.exe",
-      "cmd": "powershell.exe -nop -w hidden -enc ..."
-    }
-  ]
-  ```
-
----
 
 ## 🔒 Security & Cleanup Notes
 * **Free-Tier Data Handling:** Never upload unredacted production logs on free-tier APIs. Always rely on the built-in `anonymize_and_restore()` scrubber or test with synthetic datasets.
